@@ -1,0 +1,214 @@
+# version(1)
+# Bem-vindo ao arquivo de linguagem do Clearlag! Aqui você pode modificar as várias strings que o ClearLag usa para se adequar ao seu idioma ou preferência.
+# -- NOTA: Este é o formato: '<key>({replaceables}...):<message>'
+# -- NOTA: Os substitutos são substituídos dependendo da ordem, não pelo nome real da chave. Portanto, você também pode personalizar os nomes das chaves!
+# -- NOTA: Os símbolos { ... } representam um bloco de mensagem. Isso é aplicável em qualquer lugar que você quiser... Não inclua nenhum caractere com {, ou }
+
+####----> Comandos -->
+command.error.wrongUsage({usage},{name})=&cUso incorreto: &8/&7lagg {name} {usage}
+command.error.noPermission({name})=&cVocê não tem permissão para usar &8/&7lagg {name}
+command.error.onlyForPlayer()=&cEste comando só pode ser usado por jogadores!
+
+##]-> /lagg
+command.lagg.nopermission()=&cVocê não tem permissão para usar este comando!
+command.lagg.header()=&3-------------(&b&lSeus Comandos Clearlag&3)-------------
+command.lagg.footer()=&3----------------------------------------------------
+command.lagg.helpline({name},{desc})= &4- &8/&3lagg &b{name} &f -  {desc}
+
+##]-> /lagg admin
+command.admin.name()=admin
+command.admin.desc()=(Controla os módulos do Clearlag)
+command.admin.usage()=
+command.admin.enabledModules({moduleList})=&aMódulos recarregáveis habilitados: &7{moduleList}
+command.admin.noReloadableFields({module})={module} &cnão contém nenhum campo recarregável!
+command.admin.notEnabled({module})=&cEste módulo não está habilitado!
+command.admin.reload({module})=&aMódulo {module} foi recarregado!
+command.admin.failedReload({module})=&cFalha ao recarregar o módulo {module}
+command.admin.invalidModule({argument})=&cMódulo inválido: {argument}
+command.admin.enabledModules({modules})=&aMódulos Habilitados: &7{modules}
+command.admin.stoppedModule({module})=&aMódulo {module} foi &cparado&a!
+command.admin.startableModules({modules})=&aMódulos que podem ser iniciados: &7{modules}
+command.admin.alreadyEnabled({module})=&cEste módulo já está habilitado!
+command.admin.enabled({module})=&aMódulo {module} foi habilitado!
+command.admin.moduleStatus({listeners},{commands},{tasks},{modules})={ 
+&3=--------------[&6-&3] &b&lStatus do Módulo &3[&6-&3]----------------= 
+              &8[&7Cinza = Desabilitado&8]   &8[&aVerde = Habilitado]
+&6Ouvintes: {commands}
+&6Comandos: {commands}
+&6Tarefas: {tasks}
+&6Módulos: {modules}
+}
+command.admin.help()={
+&3=-------------[&6-&3] &b&lComandos de Módulo &3[&6-&3]---------------= 
+&4  - &3/lagg admin &creload &b<módulo>
+&4  - &3/lagg admin &cstop &b<módulo>
+&4  - &3/lagg admin &cstart &b<módulo>
+&4  - &3/lagg admin &clist
+&3-----------------------------------------------------
+}
+
+##]-> /lagg area
+command.area.name()=area
+command.area.usage()=<raio>
+command.area.desc()=(Remove entidades do seu raio)
+command.area.error({arg})=&4Argumento inválido especificado&8: &c{arg}
+command.area.message({removed},{radius})=&6[&aClearLag&6] &3{removed} &bEntidades foram removidas dentro de um raio de &3{radius}&b!
+
+##]-> /lagg checkchunk
+command.checkchunk.name()=checkchunk
+command.checkchunk.usage()=
+command.checkchunk.desc()=(Exibe as entidades do chunk)
+command.checkchunk.header()=&4*&3&m                            &8(&a&lInformações do Chunk&8)&3&m                              &4*
+command.checkchunk.tilelist()=&3 Entidades de Bloco&8:
+command.checkchunk.entitylist()=&3 Entidades&8:
+command.checkchunk.line({count},{type})=   &8- &ax{count} &7{type}
+command.checkchunk.footer()=&4*&3&m                                                                             &4*
+
+##]-> /lagg check
+command.check.name()=check
+command.check.usage()=[mundo1, mundo2...]
+command.check.desc()=(Conta entidades no(s) seu(s) mundo(s))
+command.check.invalidworld({arg})=&4Mundo inválido especificado&8: {arg}
+command.check.header()=&4*&3&m                          &8(&a&lStatus do Servidor&8)&3&m                           &4*
+command.check.printed({removed1},{mobs},{animals},{players},{chunks},{activehoppers},{inactivehoppers},{spawners},{uptime},{tps},{usedmemory},{maxmemory},{freememory})={
+&3   Itens no chão: &b{removed1}
+&3   Mobs vivos: &b{mobs}
+&3   Mobs amigáveis vivos: &b{animals}
+&3   Jogadores vivos: &b{players}
+&3   Chunks carregados: &b{chunks}
+&3   Hoppers ativos: &b{activehoppers}
+&3   Hoppers inativos: &b{inactivehoppers}
+&3   Spawners de mobs ativos: &b{spawners}
+&3   Tempo de atividade: &b{uptime}
+&3   TPS Atual: &b{tps}
+&3   Uso de RAM: &b{usedmemory}&7/&b{maxmemory} &7MB
+&3   Memória Livre: &b{freememory} &7MB
+}
+command.check.footer()=&4*&3&m                                                                             &4*
+
+##]-> /lagg chunk
+command.chunk.name()=chunk
+command.chunk.usage()=[tamanho-da-lista]
+command.chunk.desc()=(Encontra chunks com lag)
+command.chunk.header()=&7&m                           &7( &bChunks Maiores &7)&m                           "
+command.chunk.print({order},{world},{x},{z},{count})=&4{order}&7) &3Mundo: &b{world}  &3x: &b{x}  &3z: &b{z}  &3Entidades: &b{count}
+
+##]-> /lagg clear
+command.clear.name()=clear
+command.clear.usage()=
+command.clear.desc()=(Remove entidades do(s) seu(s) mundo(s))
+command.clear.message({count})=&6[&aClearLag&6] &a&bVocê acabou de remover &3{count}&b entidades!
+
+
+##]-> /lagg gc
+command.gc.name()=gc
+command.gc.usage()=
+command.gc.desc()=(Solicitar coleta de lixo)
+command.gc.message()=&6[&aClearLag&6] &a&bSolicitando coleta de lixo imediata! &7(Aviso: O VM do Java irá automaticamente liberar memória de forma eficiente. Use este comando apenas para depuração ou para forçar a limpeza de um grande heap)
+
+##]-> /lagg halt
+command.halt.name()=halt
+command.halt.usage()=[on/off]
+command.halt.desc()=(Interrompe a maioria das atividades do servidor)
+command.halt.halted()=&6[&aClearLag&6] &a&bA atividade do servidor foi &cinterrompida&b!
+command.halt.unhalted()=&6[&aClearLag&6] &a&aA atividade do servidor não está mais interrompida!
+
+##]-> /lagg killmobs
+command.killmobs.name()=killmobs
+command.killmobs.usage()=
+command.killmobs.desc()=(Remove mobs de seus mundos)
+command.killmobs.message({count})=&6[&aClearLag&6] &a&3{count} &bMobs foram removidos!
+
+##]-> /lagg profile
+command.profile.name()=profile
+command.profile.usage()=<sample-seconds> <sample-type>
+command.profile.desc()=(Perfila eventos que causam lag)
+command.profile.invalidtime({arg})=&4Tempo de amostra especificado inválido&8: &c{arg}
+command.profile.invalidprofiler({arg},{profilers})={
+&4Profiler inválido especificado&8: &c{arg}
+&cProfissionais válidos&8: &7{profilers}
+}
+command.profile.nosamples()=&cNenhuma amostra registrada durante o tempo de amostra
+command.profile.header()=&7&m                           &7( &bAmostras de Chunk &7)&m
+command.profile.line({listing},{world},{x},{z},{samples})=&4{listing}&7) &3Mundo: &b{world}&7, &3x: &b{x}&7, &3z: &b{z}   &3Tamanho da Amostra: &b{samples}
+command.profile.started({time})=&6[&aClearLag&6] &aProfiler iniciado, executando por &7{time} &asegundos
+
+##]-> /lagg reload
+command.reload.name()=reload
+command.reload.usage()=
+command.reload.desc()=(Recarrega o clearlag)
+command.reload.begin()=&6[&aClearLag&6] &bTentando recarregar módulos...
+command.reload.successful()=&6[&aClearLag&6] &bMódulos foram recarregados!
+
+##]-> /lagg samplememory
+command.samplememory.name()=samplememory
+command.samplememory.usage()=<sample-seconds>
+command.samplememory.desc()=(Amostra uso de memória/GC)
+command.samplememory.invalidinteger({arg})=&4Número inteiro especificado inválido&8: &c{arg}
+command.samplememory.begin({time})=&aExecutando amostrador de memória por &7{time} &asegundos
+command.samplememory.header()=&4*&3&m                       &8(&a&lEstatísticas de Memória&8)&3&m                        &4*
+command.samplememory.memory({high},{average})={
+&aMemória (Em MB):
+&3   Maior Uso de Memória Por-tick: &b{high}
+&3   Uso Médio de Memória Por-tick: &b{average}
+}
+command.samplememory.gc({total},{highest},{lowest},{averagetime},{averageticks})={
+&aColetor de Lixo (Baseado em ticks, em Milissegundos):
+&3   Total de coleções de GC (Por Tick): &b{total}
+&3   Maior tempo do Coletor de Lixo: &b{highest}
+&3   Menor tempo do Coletor de Lixo: &b{lowest}
+&3   Tempo Médio do Coletor de Lixo: &b{averagetime}
+&3   Ticks Médios Entre Coletas: &b{averageticks}
+}
+command.samplememory.notenoughtime()=&cTempo de amostra não é longo o suficiente para resultados do coletor de lixo
+
+##]-> /lagg sampleticks
+command.sampleticks.name()=sampleticks
+command.sampleticks.usage()=[ticksToSample] [raw/stats]
+command.sampleticks.desc()=(Amostra os ticks do seu servidor)
+command.sampleticks.start({threadname},{time})=&aIniciado amostragem de tick completo na thread &7{threadname} &apara &7{time} &aticks &7(Estimativa, não 100% exata)
+command.sampleticks.rawheader()=&cTempos de tick brutos: &7(O tick normal está entre 0-50ms de tempo)
+command.sampleticks.rawprint({time})=&8 - {time}
+command.sampleticks.print({large},{small},{average},{spikes})={
+&aEstatísticas de Tick: &7(O tick normal está entre 0-50ms de tempo)
+&3   Tick maior: {large}
+&3   Tick menor: {small}
+&3   Tick médio: {average}
+&3   Picos: {spikes}
+}
+
+##]-> /lagg tpchunk
+command.tpchunk.name()=tpchunk
+command.tpchunk.usage()=<x> <z> [world]
+command.tpchunk.desc()=(Teleporta para chunks)
+command.tpchunk.begin()=&6[&aClearLag&6] &bTentando recarregar módulos...
+command.tpchunk.successful()=&6[&aClearLag&6] &bMódulos foram recarregados!
+command.tpchunk.invalidinteger({arg})=&4Número inteiro especificado inválido&8: &c{arg}
+command.tpchunk.invalidworld({arg})=&4Mundo não existe&8: &c{arg}
+command.tpchunk.teleported({x},{z})=&6[&aClearLag&6] &bTeletransportado para o chunk: &3{x}&7, &3{z}
+
+##]-> /lagg tps
+command.tps.name()=tps
+command.tps.usage()=
+command.tps.desc()=(Exibe a taxa média de tick do servidor)
+command.tps.print({tps})=&6[&aClearLag&6] &a{tps}
+
+##]-> /lagg unloadchunks
+command.unloadchunks.name()=unloadchunks
+command.unloadchunks.usage()=
+command.unloadchunks.desc()=(Descarrega chunks não utilizados)
+command.unloadchunks.print({chunks})=&6[&aClearLag&6] &3{chunks} &bmundos foram descarregados!
+
+##]-> /lagg memory
+command.memory.name()=memory
+command.memory.usage()=[tick-rate]
+command.memory.desc()=(Ver informações do Heap)
+command.memory.message()=&3Amostragem do heap da JVM iniciada nos pools de memória listados
+command.memory.invalidinteger({arg})=&4Taxa de amostragem inválida especificada&8: &c{arg}
+
+##]-> /lagg performance
+command.performance.name()=performance
+command.performance.usage()=[tick-rate]
+command.performance.desc()=(Ver Desempenho do Servidor)
+command.performance.message()=&3Amostragem de threads iniciada (Mais &1sleep&3 é melhor!)
+command.performance.invalidinteger({arg})=&4Taxa de amostragem inválida especificada&8: &c{arg}
