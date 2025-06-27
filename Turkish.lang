@@ -1,0 +1,210 @@
+# version(1)
+# Clearlag dil dosyasına hoş geldiniz! Burada, ClearLag'in kullandığı çeşitli mesajları dilinize veya tercihinize göre düzenleyebilirsiniz.
+
+####----> Komutlar -->
+command.error.wrongUsage({usage},{name})=&cHatalı kullanım: &8/&7lagg {name} {usage}
+command.error.noPermission({name})=&c&8/&7lagg {name} &ckomutunu kullanmak için izniniz yok
+command.error.onlyForPlayer()=&cBu komut yalnızca oyuncular tarafından kullanılabilir!
+
+##]-> /lagg
+command.lagg.nopermission()=&cBu komutu kullanmak için izniniz yok!
+command.lagg.header()=&3-------------(&b&lClearLag Komutları&3)-------------
+command.lagg.footer()=&3----------------------------------------------------
+command.lagg.helpline({name},{desc})= &4- &8/&3lagg &b{name} &f - {desc}
+
+##]-> /lagg admin
+command.admin.name()=admin
+command.admin.desc()=(Clearlag modüllerini kontrol et)
+command.admin.usage()=
+command.admin.enabledModules({moduleList})=&aEtkin yeniden yüklenebilir modüller: &7{moduleList}
+command.admin.noReloadableFields({module})={module} &cyeniden yüklenebilir alan içermiyor!
+command.admin.notEnabled({module})=&cBu modül etkin değil!
+command.admin.reload({module})=&a{module} modülü yeniden yüklendi!
+command.admin.failedReload({module})=&c{module} modülü yeniden yüklenemedi
+command.admin.invalidModule({argument})=&cGeçersiz modül: {argument}
+command.admin.enabledModules({modules})=&aEtkin Modüller: &7{modules}
+command.admin.stoppedModule({module})=&a{module} modülü &cdurduruldu&a!
+command.admin.startableModules({modules})=&aBaşlatılabilir Modüller: &7{modules}
+command.admin.alreadyEnabled({module})=&cBu modül zaten etkin!
+command.admin.enabled({module})=&a{module} modülü etkinleştirildi!
+command.admin.moduleStatus({listeners},{commands},{tasks},{modules})={
+&3=--------------[&6-&3] &b&lModül Durumu &3[&6-&3]----------------=
+              &8[&7Gri = Devre Dışı&8]   &8[&aYeşil = Etkin&8]
+&6Dinleyiciler: {listeners}
+&6Komutlar: {commands}
+&6Görevler: {tasks}
+&6Modüller: {modules}
+}
+command.admin.help()={
+&3=-------------[&6-&3] &b&lModül Komutları &3[&6-&3]---------------=
+&4  - &3/lagg admin &creload &b<modül>
+&4  - &3/lagg admin &cstop &b<modül>
+&4  - &3/lagg admin &cstart &b<modül>
+&4  - &3/lagg admin &clist
+&3-----------------------------------------------------
+}
+
+##]-> /lagg area
+command.area.name()=area
+command.area.usage()=<yarıçap>
+command.area.desc()=(Belirli bir yarıçaptaki varlıkları temizler)
+command.area.error({arg})=&4Geçersiz argüman belirtildi&8: &c{arg}
+command.area.message({removed},{radius})=&6[&aClearLag&6] &3{removed} &bvarlık, &3{radius} &bblok yarıçap içinde temizlendi!
+
+##]-> /lagg checkchunk
+command.checkchunk.name()=chunkkontrol
+command.checkchunk.usage()=
+command.checkchunk.desc()=(Chunk içindeki varlıkları gösterir)
+command.checkchunk.header()=&4*&3&m                            &8(&a&lChunk Bilgisi&8)&3&m                              &4*
+command.checkchunk.tilelist()=&3 Blok Varlıkları&8:
+command.checkchunk.entitylist()=&3 Varlıklar&8:
+command.checkchunk.line({count},{type})=   &8- &ax{count} &7{type}
+command.checkchunk.footer()=&4*&3&m                                                                             &4*
+
+##]-> /lagg check
+command.check.name()=kontrol
+command.check.usage()=[dünya1, dünya2...]
+command.check.desc()=(Dünya(lar)ınızdaki varlıkları sayar)
+command.check.invalidworld({arg})=&4Geçersiz dünya belirtildi&8: {arg}
+command.check.header()=&4*&3&m                          &8(&a&lSunucu Durumu&8)&3&m                           &4*
+command.check.printed({removed1},{mobs},{animals},{players},{chunks},{activehoppers},{inactivehoppers},{spawners},{uptime},{tps},{usedmemory},{maxmemory},{freememory})={
+&3   Yerdeki eşyalar: &b{removed1}
+&3   Canavarlar: &b{mobs}
+&3   Dost canlılar: &b{animals}
+&3   Oyuncular: &b{players}
+&3   Yüklü chunklar: &b{chunks}
+&3   Aktif hoppers: &b{activehoppers}
+&3   Boşta hoppers: &b{inactivehoppers}
+&3   Aktif spawnerlar: &b{spawners}
+&3   Çalışma süresi: &b{uptime}
+&3   Mevcut TPS: &b{tps}
+&3   RAM Kullanımı: &b{usedmemory}&7/&b{maxmemory} &7MB
+&3   Boş Bellek: &b{freememory} &7MB
+}
+command.check.footer()=&4*&3&m                                                                             &4*
+
+##]-> /lagg chunk
+command.chunk.name()=chunk
+command.chunk.usage()=[liste-boyutu]
+command.chunk.desc()=(Gecikme yaratan chunkları bulur)
+command.chunk.header()=&7&m                           &7( &bEn Büyük Chunklar &7)&m
+command.chunk.print({order},{world},{x},{z},{count})=&4{order}&7) &3Dünya: &b{world}  &3x: &b{x}  &3z: &b{z}  &3Varlıklar: &b{count}
+
+##]-> /lagg clear
+command.clear.name()=temizle
+command.clear.usage()=
+command.clear.desc()=(Dünyalardaki varlıkları temizler)
+command.clear.message({count})=&6[&aClearLag&6] &a&bToplamda &3{count}&b varlık temizlendi!
+
+##]-> /lagg gc
+command.gc.name()=gc
+command.gc.usage()=
+command.gc.desc()=(Çöp toplayıcıyı çalıştırır)
+command.gc.message()=&6[&aClearLag&6] &a&bAnında çöp toplama istendi! &7(Uyarı: Java zaten belleği otomatik olarak verimli şekilde temizler. Bu komut yalnızca hata ayıklamak veya büyük yığınları zorla temizlemek için kullanılmalıdır.)
+
+##]-> /lagg halt
+command.halt.name()=durdur
+command.halt.usage()=[aç/kapat]
+command.halt.desc()=(Sunucu etkinliklerini duraklatır)
+command.halt.halted()=&6[&aClearLag&6] &a&bSunucu etkinlikleri &cduraklatıldı&b!
+command.halt.unhalted()=&6[&aClearLag&6] &a&bSunucu etkinlikleri yeniden başlatıldı!
+
+##]-> /lagg killmobs
+command.killmobs.name()=moböldür
+command.killmobs.usage()=
+command.killmobs.desc()=(Dünyalardaki canavarları temizler)
+command.killmobs.message({count})=&6[&aClearLag&6] &a&3{count} &bcanavar temizlendi!
+
+##]-> /lagg profile
+command.profile.name()=profil
+command.profile.usage()=<örnekleme-süresi> <örnekleme-türü>
+command.profile.desc()=(Gecikmeye neden olan olayları profille)
+command.profile.invalidtime({arg})=&4Geçersiz örnekleme süresi belirtildi&8: &c{arg}
+command.profile.invalidprofiler({arg},{profilers})={
+&4Geçersiz Profilleyici belirtildi&8: &c{arg}
+&cGeçerli Profilleyiciler&8: &7{profilers}
+}
+command.profile.nosamples()=&cÖrnekleme süresince veri toplanamadı
+command.profile.header()=&7&m                           &7( &bChunk Örnekleri &7)&m
+command.profile.line({listing},{world},{x},{z},{samples})=&4{listing}&7) &3Dünya: &b{world}&7, &3x: &b{x}&7, &3z: &b{z}   &3Örnek Sayısı: &b{samples}
+command.profile.started({time})=&6[&aClearLag&6] &aProfil başlatıldı, &7{time} &asaniye sürecek
+
+##]-> /lagg reload
+command.reload.name()=yenidenyükle
+command.reload.usage()=
+command.reload.desc()=(Clearlag modüllerini yeniden yükler)
+command.reload.begin()=&6[&aClearLag&6] &bModüller yeniden yükleniyor...
+command.reload.successful()=&6[&aClearLag&6] &bModüller başarıyla yüklendi!
+
+##]-> /lagg samplememory
+command.samplememory.name()=bellekörnekle
+command.samplememory.usage()=<süre>
+command.samplememory.desc()=(Bellek/Çöp toplayıcı kullanımı örneklenir)
+command.samplememory.invalidinteger({arg})=&4Geçersiz sayı belirtildi&8: &c{arg}
+command.samplememory.begin({time})=&aBellek örnekleyici &7{time} &asaniyeliğine başlatıldı
+command.samplememory.header()=&4*&3&m                       &8(&a&lBellek İstatistikleri&8)&3&m                        &4*
+command.samplememory.memory({high},{average})={
+&aBellek (MB cinsinden):
+&3   En yüksek bellek kullanımı: &b{high}
+&3   Ortalama bellek kullanımı: &b{average}
+}
+command.samplememory.gc({total},{highest},{lowest},{averagetime},{averageticks})={
+&aÇöp Toplayıcı (ms cinsinden):
+&3   Toplam GC işlemi: &b{total}
+&3   En uzun GC süresi: &b{highest}
+&3   En kısa GC süresi: &b{lowest}
+&3   Ortalama GC süresi: &b{averagetime}
+&3   Ortalama GC aralığı (tick): &b{averageticks}
+}
+command.samplememory.notenoughtime()=&cÇöp toplayıcı sonucu için yeterli süre örneklenmedi
+
+##]-> /lagg sampleticks
+command.sampleticks.name()=tickörnekle
+command.sampleticks.usage()=[örneklenecek-tick] [ham/istatistik]
+command.sampleticks.desc()=(Sunucunun tick süresini örnekle)
+command.sampleticks.start({threadname},{time})=&aThread &7{threadname} &aüzerinde &7{time} &atiklik örnekleme başlatıldı
+command.sampleticks.rawheader()=&cHam tick süreleri: &7(Normal tick süresi 0-50ms arasıdır)
+command.sampleticks.rawprint({time})=&8 - {time}
+command.sampleticks.print({large},{small},{average},{spikes})={
+&aTick İstatistikleri: &7(Normal tick süresi 0-50ms arasıdır)
+&3   En uzun tick: {large}
+&3   En kısa tick: {small}
+&3   Ortalama tick: {average}
+&3   Dalgalar (ani artışlar): {spikes}
+}
+
+##]-> /lagg tpchunk
+command.tpchunk.name()=chunkgit
+command.tpchunk.usage()=<x> <z> [dünya]
+command.tpchunk.desc()=(Belirtilen chunk’a ışınlan)
+command.tpchunk.begin()=&6[&aClearLag&6] &bModüller yeniden yükleniyor...
+command.tpchunk.successful()=&6[&aClearLag&6] &bModüller başarıyla yüklendi!
+command.tpchunk.invalidinteger({arg})=&4Geçersiz sayı belirtildi&8: &c{arg}
+command.tpchunk.invalidworld({arg})=&4Dünya bulunamadı&8: &c{arg}
+command.tpchunk.teleported({x},{z})=&6[&aClearLag&6] &bChunk konumuna ışınlandınız: &3{x}&7, &3{z}
+
+##]-> /lagg tps
+command.tps.name()=tps
+command.tps.usage()=
+command.tps.desc()=(Sunucunun ortalama TPS değerini gösterir)
+command.tps.print({tps})=&6[&aClearLag&6] &a{tps}
+
+##]-> /lagg unloadchunks
+command.unloadchunks.name()=chunkboşalt
+command.unloadchunks.usage()=
+command.unloadchunks.desc()=(Kullanılmayan chunkları boşaltır)
+command.unloadchunks.print({chunks})=&6[&aClearLag&6] &3{chunks} &bchunk boşaltıldı!
+
+##]-> /lagg memory
+command.memory.name()=bellek
+command.memory.usage()=[tick-oranı]
+command.memory.desc()=(Heap belleğini gösterir)
+command.memory.message()=&3Listelenen bellek havuzlarında JVM heap örneklemesi başlatıldı
+command.memory.invalidinteger({arg})=&4Geçersiz sayı belirtildi&8: &c{arg}
+
+##]-> /lagg performance
+command.performance.name()=performans
+command.performance.usage()=[tick-oranı]
+command.performance.desc()=(Sunucu performansını görüntüle)
+command.performance.message()=&3Thread örneklemesi başlatıldı (&1uyku&3 süresi ne kadar fazlaysa o kadar iyi!)
+command.performance.invalidinteger({arg})=&4Geçersiz sayı belirtildi&8: &c{arg}
